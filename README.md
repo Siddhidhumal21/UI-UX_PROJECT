@@ -9,7 +9,9 @@ Featured Projects -
 
 3.Plant Shopping App: Mobile Application UI/UX Design.
 
-4.Sales Performance Dashboard: Interactive Data Visualisation using Microsoft Power BI.
+4. iPhone Hub UI/UX project
+
+5.Sales Performance Dashboard: Interactive Data Visualisation using Microsoft Power BI.
 
 
 
